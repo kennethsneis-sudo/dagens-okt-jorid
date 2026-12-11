@@ -3025,8 +3025,8 @@
 "dag": "Tirsdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Endurance max 90 min max 160w",
-"min": 75,
+"okt": "Day off",
+"min": 60,
 "kom": null
 },
 {
@@ -3035,8 +3035,8 @@
 "dag": "Onsdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "5×[12×(30/15) @300/125], p8 min mellom sett",
-"min": 150,
+"okt": "Day off",
+"min": 120,
 "kom": null
 },
 {
@@ -3045,8 +3045,8 @@
 "dag": "Torsdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "VO2 hard start 6x4min (0:40@320+3:20@270), p5min",
-"min": 120,
+"okt": "Endurance max 90 min max 160w",
+"min": 75,
 "kom": null
 },
 {
@@ -3055,8 +3055,8 @@
 "dag": "Fredag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Endurance max 90 min max 160w",
-"min": 75,
+"okt": "Endurance 90-150 min",
+"min": 120,
 "kom": null
 },
 {
@@ -3065,8 +3065,8 @@
 "dag": "Lørdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Rolig  langtur",
-"min": 240,
+"okt": "Endurance 90-150 min",
+"min": 120,
 "kom": null
 },
 {
@@ -3075,8 +3075,8 @@
 "dag": "Søndag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Rolig  langtur",
-"min": 240,
+"okt": "Endurance med  3×3×30s maks. 4 min mellom rep, 8 min mellom serier",
+"min": 120,
 "kom": null
 },
 {
@@ -3085,8 +3085,8 @@
 "dag": "Mandag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Day off",
-"min": 0,
+"okt": "Endurance 90-150 min",
+"min": 120,
 "kom": null
 },
 {
@@ -3095,7 +3095,7 @@
 "dag": "Tirsdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "6 x 1min @maks (450??), p6min",
+"okt": "VO2 7x3,5min @290, P4-6 min",
 "min": 120,
 "kom": null
 },
@@ -3105,7 +3105,7 @@
 "dag": "Onsdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Endurance 90-150 min",
+"okt": "VO2 hard start 6x4min (0:40@320+3:20@270), p5min",
 "min": 120,
 "kom": null
 },
@@ -3115,8 +3115,8 @@
 "dag": "Torsdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Endurance 90-150 min",
-"min": 120,
+"okt": "Endurance max 90 min max 160w",
+"min": 75,
 "kom": null
 },
 {
@@ -3125,8 +3125,8 @@
 "dag": "Fredag",
 "hoved": "VO2",
 "sek": null,
-"okt": "VO2 5x5min@275, P4-6min",
-"min": 120,
+"okt": "Endurance max 90 min max 160w",
+"min": 75,
 "kom": null
 },
 {
@@ -3135,8 +3135,8 @@
 "dag": "Lørdag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Rolig  langtur",
-"min": 240,
+"okt": "4×[12×(30/15)@300/125], p8 min mellom sett",
+"min": 150,
 "kom": null
 },
 {
@@ -3145,13 +3145,363 @@
 "dag": "Søndag",
 "hoved": "VO2",
 "sek": null,
-"okt": "Rolig  langtur",
-"min": 240,
+"okt": "VO2 7x3,5min @290, P4-6 min",
+"min": 150,
 "kom": null
 },
 {
 "date": "2026-12-21",
 "week": "w52 2026",
+"dag": "Mandag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance max 90 min max 160w",
+"min": 75,
+"kom": null
+},
+{
+"date": "2026-12-22",
+"week": "w52 2026",
+"dag": "Tirsdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance max 90 min max 160w",
+"min": 75,
+"kom": null
+},
+{
+"date": "2026-12-23",
+"week": "w52 2026",
+"dag": "Onsdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "5×[12×(30/15) @300/125], p8 min mellom sett",
+"min": 150,
+"kom": null
+},
+{
+"date": "2026-12-24",
+"week": "w52 2026",
+"dag": "Torsdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Day off",
+"min": 45,
+"kom": null
+},
+{
+"date": "2026-12-25",
+"week": "w52 2026",
+"dag": "Fredag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2026-12-26",
+"week": "w52 2026",
+"dag": "Lørdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2026-12-27",
+"week": "w52 2026",
+"dag": "Søndag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Day off",
+"min": 0,
+"kom": null
+},
+{
+"date": "2026-12-28",
+"week": "w53 2026",
+"dag": "Mandag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Day off",
+"min": 0,
+"kom": null
+},
+{
+"date": "2026-12-29",
+"week": "w53 2026",
+"dag": "Tirsdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Day off",
+"min": 0,
+"kom": null
+},
+{
+"date": "2026-12-30",
+"week": "w53 2026",
+"dag": "Onsdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance med  3×3×30s maks. 4 min mellom rep, 8 min mellom serier",
+"min": 75,
+"kom": null
+},
+{
+"date": "2026-12-31",
+"week": "w53 2026",
+"dag": "Torsdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-01",
+"week": "w53 2026",
+"dag": "Fredag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-02",
+"week": "w53 2026",
+"dag": "Lørdag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Endurance m 1x90 min @225-230",
+"min": 240,
+"kom": null
+},
+{
+"date": "2027-01-03",
+"week": "w53 2026",
+"dag": "Søndag",
+"hoved": "VO2",
+"sek": null,
+"okt": "Enduranse low",
+"min": 180,
+"kom": null
+},
+{
+"date": "2027-01-04",
+"week": "w1 2027",
+"dag": "Mandag",
+"hoved": "THP",
+"sek": null,
+"okt": "Day off",
+"min": 0,
+"kom": null
+},
+{
+"date": "2027-01-05",
+"week": "w1 2027",
+"dag": "Tirsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Alpe duZwift @240-245 (ikke stopp før det er gått 45 min, la helle watt synke) + Styrkeprogram etter sykkel",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-06",
+"week": "w1 2027",
+"dag": "Onsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Løp 30-45 min HR 135-150  + Sykkel  90 min  endurance low",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-07",
+"week": "w1 2027",
+"dag": "Torsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-08",
+"week": "w1 2027",
+"dag": "Fredag",
+"hoved": "THP",
+"sek": null,
+"okt": "3x16@THP (250),  p8 min  mellom   + Styrkeprogram etter sykkel",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-09",
+"week": "w1 2027",
+"dag": "Lørdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Løp 40-50 min HR 135-150  + Sykkel  90-120 min  endurance low",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-10",
+"week": "w1 2027",
+"dag": "Søndag",
+"hoved": "THP",
+"sek": null,
+"okt": "Rolig  langtur",
+"min": 240,
+"kom": null
+},
+{
+"date": "2027-01-11",
+"week": "w2 2027",
+"dag": "Mandag",
+"hoved": "THP",
+"sek": null,
+"okt": "Day off",
+"min": 0,
+"kom": null
+},
+{
+"date": "2027-01-12",
+"week": "w2 2027",
+"dag": "Tirsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Endurance med  3×3×30s maks. 4 min mellom rep, 8 min mellom serier + Styrkeprogram etter sykkel",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-13",
+"week": "w2 2027",
+"dag": "Onsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Løp 40-50 min HR 135-150  + Sykkel  90 min  endurance low",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-14",
+"week": "w2 2027",
+"dag": "Torsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-15",
+"week": "w2 2027",
+"dag": "Fredag",
+"hoved": "THP",
+"sek": null,
+"okt": "3x18@THP (250),  p8 min  mellom   + Styrkeprogram etter sykkel",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-16",
+"week": "w2 2027",
+"dag": "Lørdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Løp 40-50 min HR 135-150  + Sykkel  90-120 min  endurance low",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-17",
+"week": "w2 2027",
+"dag": "Søndag",
+"hoved": "THP",
+"sek": null,
+"okt": "Rolig  langtur",
+"min": 240,
+"kom": null
+},
+{
+"date": "2027-01-18",
+"week": "w3 2027",
+"dag": "Mandag",
+"hoved": "THP",
+"sek": null,
+"okt": "Day off",
+"min": 0,
+"kom": null
+},
+{
+"date": "2027-01-19",
+"week": "w3 2027",
+"dag": "Tirsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "SS 3×30min @ 230, p8min + Styrkeprogram etter sykkel",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-20",
+"week": "w3 2027",
+"dag": "Onsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Løp 30-45 min HR 135-150  + Sykkel  90 min  endurance low",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-21",
+"week": "w3 2027",
+"dag": "Torsdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Endurance 90-150 min",
+"min": 120,
+"kom": null
+},
+{
+"date": "2027-01-22",
+"week": "w3 2027",
+"dag": "Fredag",
+"hoved": "THP",
+"sek": null,
+"okt": "3x20@THP (250),  p8 min  mellom   + Styrkeprogram etter sykkel",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-23",
+"week": "w3 2027",
+"dag": "Lørdag",
+"hoved": "THP",
+"sek": null,
+"okt": "Løp 40-50 min HR 135-150  + Sykkel  90-120 min  endurance low",
+"min": 150,
+"kom": null
+},
+{
+"date": "2027-01-24",
+"week": "w3 2027",
+"dag": "Søndag",
+"hoved": "THP",
+"sek": null,
+"okt": "Rolig  langtur",
+"min": 270,
+"kom": null
+},
+{
+"date": "2027-01-25",
+"week": "w4 2027",
 "dag": "Mandag",
 "hoved": "Deload",
 "sek": null,
@@ -3160,8 +3510,8 @@
 "kom": null
 },
 {
-"date": "2026-12-22",
-"week": "w52 2026",
+"date": "2027-01-26",
+"week": "w4 2027",
 "dag": "Tirsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3170,8 +3520,8 @@
 "kom": null
 },
 {
-"date": "2026-12-23",
-"week": "w52 2026",
+"date": "2027-01-27",
+"week": "w4 2027",
 "dag": "Onsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3180,8 +3530,8 @@
 "kom": null
 },
 {
-"date": "2026-12-24",
-"week": "w52 2026",
+"date": "2027-01-28",
+"week": "w4 2027",
 "dag": "Torsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3190,8 +3540,8 @@
 "kom": null
 },
 {
-"date": "2026-12-25",
-"week": "w52 2026",
+"date": "2027-01-29",
+"week": "w4 2027",
 "dag": "Fredag",
 "hoved": "Deload",
 "sek": null,
@@ -3200,8 +3550,8 @@
 "kom": null
 },
 {
-"date": "2026-12-26",
-"week": "w52 2026",
+"date": "2027-01-30",
+"week": "w4 2027",
 "dag": "Lørdag",
 "hoved": "Deload",
 "sek": null,
@@ -3210,8 +3560,8 @@
 "kom": null
 },
 {
-"date": "2026-12-27",
-"week": "w52 2026",
+"date": "2027-01-31",
+"week": "w4 2027",
 "dag": "Søndag",
 "hoved": "Deload",
 "sek": null,
@@ -3220,8 +3570,8 @@
 "kom": null
 },
 {
-"date": "2026-12-28",
-"week": "w53 2026",
+"date": "2027-02-01",
+"week": "w5 2027",
 "dag": "Mandag",
 "hoved": "Deload",
 "sek": null,
@@ -3230,8 +3580,8 @@
 "kom": null
 },
 {
-"date": "2026-12-29",
-"week": "w53 2026",
+"date": "2027-02-02",
+"week": "w5 2027",
 "dag": "Tirsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3240,8 +3590,8 @@
 "kom": null
 },
 {
-"date": "2026-12-30",
-"week": "w53 2026",
+"date": "2027-02-03",
+"week": "w5 2027",
 "dag": "Onsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3250,8 +3600,8 @@
 "kom": null
 },
 {
-"date": "2026-12-31",
-"week": "w53 2026",
+"date": "2027-02-04",
+"week": "w5 2027",
 "dag": "Torsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3260,8 +3610,8 @@
 "kom": null
 },
 {
-"date": "2027-01-01",
-"week": "w53 2026",
+"date": "2027-02-05",
+"week": "w5 2027",
 "dag": "Fredag",
 "hoved": "Deload",
 "sek": null,
@@ -3270,8 +3620,8 @@
 "kom": null
 },
 {
-"date": "2027-01-02",
-"week": "w53 2026",
+"date": "2027-02-06",
+"week": "w5 2027",
 "dag": "Lørdag",
 "hoved": "Deload",
 "sek": null,
@@ -3280,8 +3630,8 @@
 "kom": null
 },
 {
-"date": "2027-01-03",
-"week": "w53 2026",
+"date": "2027-02-07",
+"week": "w5 2027",
 "dag": "Søndag",
 "hoved": "Deload",
 "sek": null,
@@ -3290,8 +3640,8 @@
 "kom": null
 },
 {
-"date": "2027-01-04",
-"week": "w1 2027",
+"date": "2027-02-08",
+"week": "w6 2027",
 "dag": "Mandag",
 "hoved": "Deload",
 "sek": null,
@@ -3300,8 +3650,8 @@
 "kom": null
 },
 {
-"date": "2027-01-05",
-"week": "w1 2027",
+"date": "2027-02-09",
+"week": "w6 2027",
 "dag": "Tirsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3310,8 +3660,8 @@
 "kom": null
 },
 {
-"date": "2027-01-06",
-"week": "w1 2027",
+"date": "2027-02-10",
+"week": "w6 2027",
 "dag": "Onsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3320,8 +3670,8 @@
 "kom": null
 },
 {
-"date": "2027-01-07",
-"week": "w1 2027",
+"date": "2027-02-11",
+"week": "w6 2027",
 "dag": "Torsdag",
 "hoved": "Deload",
 "sek": null,
@@ -3330,8 +3680,8 @@
 "kom": null
 },
 {
-"date": "2027-01-08",
-"week": "w1 2027",
+"date": "2027-02-12",
+"week": "w6 2027",
 "dag": "Fredag",
 "hoved": "Deload",
 "sek": null,
@@ -3340,8 +3690,8 @@
 "kom": null
 },
 {
-"date": "2027-01-09",
-"week": "w1 2027",
+"date": "2027-02-13",
+"week": "w6 2027",
 "dag": "Lørdag",
 "hoved": "Deload",
 "sek": null,
@@ -3350,8 +3700,8 @@
 "kom": null
 },
 {
-"date": "2027-01-10",
-"week": "w1 2027",
+"date": "2027-02-14",
+"week": "w6 2027",
 "dag": "Søndag",
 "hoved": "Deload",
 "sek": null,
