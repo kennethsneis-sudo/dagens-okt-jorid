@@ -54,7 +54,7 @@
 "week": "w7 2026",
 "dag": "Lørdag",
 "hoved": null,
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur m 1:38 MAX",
 "min": null,
 "kom": null
@@ -64,7 +64,7 @@
 "week": "w7 2026",
 "dag": "Søndag",
 "hoved": null,
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur",
 "min": null,
 "kom": null
@@ -94,7 +94,7 @@
 "week": "w8 2026",
 "dag": "Onsdag",
 "hoved": null,
-"sek": null,
+"sek": "Endurance",
 "okt": "1-3h@130w / Alpha 1,1-1,4",
 "min": null,
 "kom": null
@@ -144,7 +144,7 @@
 "week": "w9 2026",
 "dag": "Mandag",
 "hoved": null,
-"sek": null,
+"sek": "Endurance",
 "okt": "1,5h 100w cad 85-95",
 "min": null,
 "kom": null
@@ -184,7 +184,7 @@
 "week": "w9 2026",
 "dag": "Fredag",
 "hoved": null,
-"sek": null,
+"sek": "THP",
 "okt": "3x18@235-240",
 "min": null,
 "kom": null
@@ -194,7 +194,7 @@
 "week": "w9 2026",
 "dag": "Lørdag",
 "hoved": null,
-"sek": "6-9 timer til sammen",
+"sek": "6-9 timer til sammen · Endurance",
 "okt": "Rolig lantur",
 "min": null,
 "kom": null
@@ -204,7 +204,7 @@
 "week": "w9 2026",
 "dag": "Søndag",
 "hoved": null,
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur",
 "min": null,
 "kom": null
@@ -214,7 +214,7 @@
 "week": "w10 2026",
 "dag": "Mandag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "1h @50-70w cad 85-90",
 "min": null,
 "kom": null
@@ -274,7 +274,7 @@
 "week": "w10 2026",
 "dag": "Søndag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur (3 - 5 timer)",
 "min": null,
 "kom": null
@@ -334,7 +334,7 @@
 "week": "w11 2026",
 "dag": "Lørdag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur (3 - 5 timer)",
 "min": null,
 "kom": null
@@ -344,7 +344,7 @@
 "week": "w11 2026",
 "dag": "Søndag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur (3 - 5 timer)",
 "min": null,
 "kom": null
@@ -414,7 +414,7 @@
 "week": "w12 2026",
 "dag": "Søndag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur (3 - 5 timer)",
 "min": null,
 "kom": null
@@ -504,7 +504,7 @@
 "week": "w14 2026",
 "dag": "Tirsdag",
 "hoved": "Anaerob capacity",
-"sek": "Påske - Anaerob capacity",
+"sek": "Påske - Anaerob capacity · FRC",
 "okt": "8 x 30/15 (425w/50w) - 3 sett, p10min mellom sett",
 "min": null,
 "kom": null
@@ -534,7 +534,7 @@
 "week": "w14 2026",
 "dag": "Fredag",
 "hoved": "Anaerob capacity",
-"sek": "Påske - Anaerob capacity",
+"sek": "Påske - Anaerob capacity · FRC",
 "okt": "8x40/20 + 8x30/15 + 8x15/15 (bånn gass og max, men sittende, på alle \"på\")",
 "min": null,
 "kom": null
@@ -554,7 +554,7 @@
 "week": "w14 2026",
 "dag": "Søndag",
 "hoved": "Anaerob capacity",
-"sek": "Påske",
+"sek": "Påske · Endurance",
 "okt": "Rolig lantur (3 - 5 timer)",
 "min": null,
 "kom": null
@@ -574,7 +574,7 @@
 "week": "w15 2026",
 "dag": "Tirsdag",
 "hoved": "Anaerob capacity",
-"sek": "Fokus 30-90 sek max - Anaerob capacity",
+"sek": "Fokus 30-90 sek max - Anaerob capacity · THP",
 "okt": "Felles Moss hard - gjør denne hard",
 "min": null,
 "kom": null
@@ -594,7 +594,7 @@
 "week": "w15 2026",
 "dag": "Torsdag",
 "hoved": "Anaerob capacity",
-"sek": "Prøve å holde rolig/kontrollert",
+"sek": "Prøve å holde rolig/kontrollert · Endurance",
 "okt": "Felles Moss \"rolig\"",
 "min": null,
 "kom": null
@@ -614,7 +614,7 @@
 "week": "w15 2026",
 "dag": "Lørdag",
 "hoved": "Anaerob capacity",
-"sek": "Anaerob capacity - gjerne sammen med langtur",
+"sek": "Anaerob capacity - gjerne sammen med langtur · FRC",
 "okt": "4 x 60/120 (330w/160w) - 2 sett, p10min mellom sett",
 "min": null,
 "kom": null
@@ -624,7 +624,7 @@
 "week": "w15 2026",
 "dag": "Søndag",
 "hoved": "Anaerob capacity",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig lantur (3 - 5 timer)",
 "min": null,
 "kom": null
@@ -644,7 +644,7 @@
 "week": "w16 2026",
 "dag": "Tirsdag",
 "hoved": "Anaerob capacity",
-"sek": "Fokus 30-90 sek max - Anaerob capacity",
+"sek": "Fokus 30-90 sek max - Anaerob capacity · THP",
 "okt": "Felles Moss hard - gjør denne hard",
 "min": null,
 "kom": null
@@ -664,7 +664,7 @@
 "week": "w16 2026",
 "dag": "Torsdag",
 "hoved": "Anaerob capacity",
-"sek": "Prøve å holde rolig/kontrollert",
+"sek": "Prøve å holde rolig/kontrollert · Endurance",
 "okt": "Felles Moss \"rolig\"",
 "min": null,
 "kom": null
@@ -714,7 +714,7 @@
 "week": "w17 2026",
 "dag": "Tirsdag",
 "hoved": "Deload",
-"sek": "Holde rolig/kontrollert",
+"sek": "Holde rolig/kontrollert · Endurance",
 "okt": "Felles Moss \"rolig\"",
 "min": null,
 "kom": null
@@ -1134,7 +1134,7 @@
 "week": "w23 2026",
 "dag": "Tirsdag",
 "hoved": "Race sesong",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard - gjør denne hard",
 "min": null,
 "kom": null
@@ -1204,7 +1204,7 @@
 "week": "w24 2026",
 "dag": "Tirsdag",
 "hoved": "Race sesong",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard - gjør denne hard",
 "min": null,
 "kom": null
@@ -1234,7 +1234,7 @@
 "week": "w24 2026",
 "dag": "Fredag",
 "hoved": "Race sesong",
-"sek": null,
+"sek": "THP",
 "okt": "3:00h Enduranse med 4x16min@250, p5min",
 "min": null,
 "kom": null
@@ -1274,7 +1274,7 @@
 "week": "w25 2026",
 "dag": "Tirsdag",
 "hoved": "Race sesong",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard - gjør denne hard",
 "min": null,
 "kom": null
@@ -1304,7 +1304,7 @@
 "week": "w25 2026",
 "dag": "Fredag",
 "hoved": "Race sesong",
-"sek": null,
+"sek": "THP",
 "okt": "Spesifikk NM bakken trening, 3 x 8min, p 15min@180-200w",
 "min": null,
 "kom": null
@@ -1314,7 +1314,7 @@
 "week": "w25 2026",
 "dag": "Lørdag",
 "hoved": "Race sesong",
-"sek": null,
+"sek": "THP",
 "okt": "3:00h Enduranse med 3x6min@260, p5min (gjør intervaller sent I økta)",
 "min": null,
 "kom": null
@@ -1414,7 +1414,7 @@
 "week": "w27 2026",
 "dag": "Tirsdag",
 "hoved": "VO2 block",
-"sek": null,
+"sek": "Endurance",
 "okt": "90-120 min @100w",
 "min": 90,
 "kom": null
@@ -1464,7 +1464,7 @@
 "week": "w27 2026",
 "dag": "Søndag",
 "hoved": "VO2 block",
-"sek": null,
+"sek": "Endurance",
 "okt": "90-120 min @100w",
 "min": 90,
 "kom": null
@@ -1484,7 +1484,7 @@
 "week": "w28 2026",
 "dag": "Tirsdag",
 "hoved": "VO2 block",
-"sek": null,
+"sek": "Endurance",
 "okt": "Felles Moss",
 "min": 150,
 "kom": null
@@ -1504,7 +1504,7 @@
 "week": "w28 2026",
 "dag": "Torsdag",
 "hoved": "VO2 block",
-"sek": null,
+"sek": "Endurance",
 "okt": "Felles Moss",
 "min": 150,
 "kom": null
@@ -1784,7 +1784,7 @@
 "week": "w32 2026",
 "dag": "Torsdag",
 "hoved": "THP block",
-"sek": "Ta føringer, mest mulig tid rundt 250-270watt",
+"sek": "Ta føringer, mest mulig tid rundt 250-270watt · THP",
 "okt": "Felles Moss hard - gjør denne hard",
 "min": 150,
 "kom": null
@@ -1834,7 +1834,7 @@
 "week": "w33 2026",
 "dag": "Tirsdag",
 "hoved": "THP block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -1854,7 +1854,7 @@
 "week": "w33 2026",
 "dag": "Torsdag",
 "hoved": "THP block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -1904,7 +1904,7 @@
 "week": "w34 2026",
 "dag": "Tirsdag",
 "hoved": "THP block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -1924,7 +1924,7 @@
 "week": "w34 2026",
 "dag": "Torsdag",
 "hoved": "THP block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -1944,7 +1944,7 @@
 "week": "w34 2026",
 "dag": "Lørdag",
 "hoved": "THP block",
-"sek": null,
+"sek": "THP",
 "okt": "Over-under 3×15 min: [3 min @ 280W / 3 min @ 230W], 6 min pause",
 "min": 180,
 "kom": null
@@ -1994,7 +1994,7 @@
 "week": "w35 2026",
 "dag": "Torsdag",
 "hoved": "Deload",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard -prøv å holde denne rolig",
 "min": 150,
 "kom": null
@@ -2044,7 +2044,7 @@
 "week": "w36 2026",
 "dag": "Tirsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2064,7 +2064,7 @@
 "week": "w36 2026",
 "dag": "Torsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2114,7 +2114,7 @@
 "week": "w37 2026",
 "dag": "Tirsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2134,7 +2134,7 @@
 "week": "w37 2026",
 "dag": "Torsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2184,7 +2184,7 @@
 "week": "w38 2026",
 "dag": "Tirsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2204,7 +2204,7 @@
 "week": "w38 2026",
 "dag": "Torsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2254,7 +2254,7 @@
 "week": "w39 2026",
 "dag": "Tirsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2274,7 +2274,7 @@
 "week": "w39 2026",
 "dag": "Torsdag",
 "hoved": "THP/VO2 block",
-"sek": null,
+"sek": "THP",
 "okt": "Felles Moss hard",
 "min": 150,
 "kom": null
@@ -2614,7 +2614,7 @@
 "week": "w44 2026",
 "dag": "Onsdag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Løp - 40 min @HR 150-160",
 "min": 60,
 "kom": null
@@ -2624,7 +2624,7 @@
 "week": "w44 2026",
 "dag": "Torsdag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "THP",
 "okt": "Løp -  3x10 min HR@165-170, p5min",
 "min": 60,
 "kom": null
@@ -2644,7 +2644,7 @@
 "week": "w44 2026",
 "dag": "Lørdag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "THP",
 "okt": "Over-under 2×[12 min: 3 min @ 230w / 3 min @ 280],  p8 min  mellom   + Styrkeprogram etter sykkel",
 "min": 150,
 "kom": null
@@ -2654,7 +2654,7 @@
 "week": "w44 2026",
 "dag": "Søndag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig  langtur",
 "min": 210,
 "kom": null
@@ -2674,7 +2674,7 @@
 "week": "w45 2026",
 "dag": "Tirsdag",
 "hoved": "SS/THP",
-"sek": "Kvalitet + styrke",
+"sek": "Kvalitet + styrke · THP",
 "okt": "Alpe duZwift @250 + Styrkeprogram etter sykkel",
 "min": 120,
 "kom": null
@@ -2704,7 +2704,7 @@
 "week": "w45 2026",
 "dag": "Fredag",
 "hoved": "SS/THP",
-"sek": "Kvalitet + styrke",
+"sek": "Kvalitet + styrke · THP",
 "okt": "Over-under 3×[12 min: 3 min @ 230w / 3 min @ 280],  p8 min  mellom   + Styrkeprogram etter sykkel",
 "min": 150,
 "kom": null
@@ -2724,7 +2724,7 @@
 "week": "w45 2026",
 "dag": "Søndag",
 "hoved": "SS/THP",
-"sek": "Rolig langtur",
+"sek": "Rolig langtur · Endurance",
 "okt": "Rolig  langtur",
 "min": 240,
 "kom": null
@@ -2774,7 +2774,7 @@
 "week": "w46 2026",
 "dag": "Fredag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "THP",
 "okt": "Over-under 4×[12 min: 3 min @ 230w / 3 min @ 280],  p8 min  mellom + Styrkeprogram etter sykkel",
 "min": 150,
 "kom": null
@@ -2794,7 +2794,7 @@
 "week": "w46 2026",
 "dag": "Søndag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig  langtur",
 "min": 240,
 "kom": null
@@ -2844,7 +2844,7 @@
 "week": "w47 2026",
 "dag": "Fredag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "THP",
 "okt": "Over-under 3×[18 min: 3 min @ 230w / 3 min @ 280],  p8 min  mellom + Styrkeprogram etter sykkel",
 "min": 150,
 "kom": null
@@ -2864,7 +2864,7 @@
 "week": "w47 2026",
 "dag": "Søndag",
 "hoved": "SS/THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig  langtur",
 "min": 270,
 "kom": null
@@ -2904,7 +2904,7 @@
 "week": "w48 2026",
 "dag": "Torsdag",
 "hoved": "Deload",
-"sek": null,
+"sek": "Endurance",
 "okt": "Løp 45 min HR 140",
 "min": 45,
 "kom": null
@@ -2964,7 +2964,7 @@
 "week": "w49 2026",
 "dag": "Onsdag",
 "hoved": "VO2",
-"sek": null,
+"sek": "VO2",
 "okt": "3×[13×(30/15) @300/125], p8 min mellom sett",
 "min": 120,
 "kom": null
@@ -3004,7 +3004,7 @@
 "week": "w49 2026",
 "dag": "Søndag",
 "hoved": "VO2",
-"sek": null,
+"sek": "VO2",
 "okt": "4×[12×(30/15)@300/125], p8 min mellom sett",
 "min": 150,
 "kom": null
@@ -3134,7 +3134,7 @@
 "week": "w51 2026",
 "dag": "Lørdag",
 "hoved": "VO2",
-"sek": null,
+"sek": "VO2",
 "okt": "4×[12×(30/15)@300/125], p8 min mellom sett",
 "min": 150,
 "kom": null
@@ -3174,7 +3174,7 @@
 "week": "w52 2026",
 "dag": "Onsdag",
 "hoved": "VO2",
-"sek": null,
+"sek": "VO2",
 "okt": "5×[12×(30/15) @300/125], p8 min mellom sett",
 "min": 150,
 "kom": null
@@ -3284,7 +3284,7 @@
 "week": "w53 2026",
 "dag": "Søndag",
 "hoved": "VO2",
-"sek": null,
+"sek": "Endurance",
 "okt": "Enduranse low",
 "min": 180,
 "kom": null
@@ -3304,7 +3304,7 @@
 "week": "w1 2027",
 "dag": "Tirsdag",
 "hoved": "THP",
-"sek": null,
+"sek": "THP",
 "okt": "Alpe duZwift @240-245 (ikke stopp før det er gått 45 min, la helle watt synke) + Styrkeprogram etter sykkel",
 "min": 120,
 "kom": null
@@ -3354,7 +3354,7 @@
 "week": "w1 2027",
 "dag": "Søndag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig  langtur",
 "min": 240,
 "kom": null
@@ -3424,7 +3424,7 @@
 "week": "w2 2027",
 "dag": "Søndag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig  langtur",
 "min": 240,
 "kom": null
@@ -3494,7 +3494,7 @@
 "week": "w3 2027",
 "dag": "Søndag",
 "hoved": "THP",
-"sek": null,
+"sek": "Endurance",
 "okt": "Rolig  langtur",
 "min": 270,
 "kom": null
@@ -3534,7 +3534,7 @@
 "week": "w4 2027",
 "dag": "Torsdag",
 "hoved": "Deload",
-"sek": null,
+"sek": "Endurance",
 "okt": "Løp 45 min HR 140",
 "min": 45,
 "kom": null
