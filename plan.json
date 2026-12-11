@@ -106,7 +106,7 @@
 "hoved": null,
 "sek": null,
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -116,7 +116,7 @@
 "hoved": null,
 "sek": null,
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -126,7 +126,7 @@
 "hoved": null,
 "sek": null,
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -136,7 +136,7 @@
 "hoved": null,
 "sek": null,
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -286,7 +286,7 @@
 "hoved": "THP",
 "sek": null,
 "okt": "Day off / (45 min @50-70w cad 85-90)",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -356,7 +356,7 @@
 "hoved": "THP",
 "sek": null,
 "okt": "Day off / (45 min @50-70w cad 85-90)",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -426,7 +426,7 @@
 "hoved": "Deload",
 "sek": null,
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -436,7 +436,7 @@
 "hoved": "Deload",
 "sek": null,
 "okt": "Day off / 45 min @50-70w cad 85-90",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -566,7 +566,7 @@
 "hoved": "Anaerob capacity",
 "sek": "Påske",
 "okt": "Day off / 45 min @50-70w cad 85-90",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -636,7 +636,7 @@
 "hoved": "Anaerob capacity",
 "sek": null,
 "okt": "Day off / 45 min @50-70w cad 85-90",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -686,7 +686,7 @@
 "hoved": "Anaerob capacity",
 "sek": null,
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -696,7 +696,7 @@
 "hoved": "Anaerob capacity",
 "sek": null,
 "okt": "Day off / 45 min @50-70w cad 85-90",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -976,7 +976,7 @@
 "hoved": "Race sesong",
 "sek": "Taper - Redusert volum",
 "okt": "Day off",
-"min": null,
+"min": 0,
 "kom": null
 },
 {
@@ -3026,7 +3026,7 @@
 "hoved": "VO2",
 "sek": null,
 "okt": "Day off",
-"min": 60,
+"min": 0,
 "kom": null
 },
 {
@@ -3036,7 +3036,7 @@
 "hoved": "VO2",
 "sek": null,
 "okt": "Day off",
-"min": 120,
+"min": 0,
 "kom": null
 },
 {
@@ -3186,7 +3186,7 @@
 "hoved": "VO2",
 "sek": null,
 "okt": "Day off",
-"min": 45,
+"min": 0,
 "kom": null
 },
 {
